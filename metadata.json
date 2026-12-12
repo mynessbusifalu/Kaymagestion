@@ -1,0 +1,6 @@
+{
+  "name": "Kayma",
+  "description": "Carnet de ventes et de crédits pour les boutiques d'Afrique de l'Ouest.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
